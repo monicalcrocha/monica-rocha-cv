@@ -624,6 +624,13 @@ export const translations = {
           ]
         },
         {
+          title: "Atlassian",
+          expandable: true,
+          subItems: [
+            { title: "Get started quickly with Jira", certificateUrl: "/files/GetStartedQuicklyWithJira.pdf" }
+          ]
+        },
+        {
           title: "Santander Open Academy",
           expandable: true,
           subItems: [
@@ -1269,6 +1276,13 @@ export const translations = {
             { title: "AI Fluency: Framework & Foundations", certificateUrl: "/files/AIFluency-FrameworkFoundations.jpg" },
             { title: "Introduction to subagents", certificateUrl: "/files/Introductiontosubagents.jpg" },
             { title: "Introduction to agent skills", certificateUrl: "/files/Introductiontoagentskills.jpg" }
+          ]
+        },
+        {
+          title: "Atlassian",
+          expandable: true,
+          subItems: [
+            { title: "Get started quickly with Jira", certificateUrl: "/files/GetStartedQuicklyWithJira.pdf" }
           ]
         },
         {
