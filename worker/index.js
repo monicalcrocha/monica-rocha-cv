@@ -44,7 +44,10 @@ async function readJson(req, max = 20000) {
   try { return JSON.parse(text); } catch { return {}; }
 }
 
-const ALLOWED_ORIGINS = ['https://monica-rocha-cv.mrocha.io'];
+const PM_ORIGIN = 'https://monica-rocha-cv-pm.mrocha.io';
+const ALLOWED_ORIGINS = ['https://monica-rocha-cv.mrocha.io', PM_ORIGIN];
+// Tags the email subject so requests from the PM edition are easy to tell apart.
+const tag = req => (req.headers.get('Origin') === PM_ORIGIN ? ' (CV PM)' : '');
 
 // Cloudflare Turnstile check. Skipped only while TURNSTILE_SECRET is not configured.
 async function verifyTurnstile(token, req, env) {
@@ -69,7 +72,7 @@ async function handleContact(req, env) {
   const phone = clean(d.phone, 50), reason = clean(d.reason);
   if (!name || !email || !company) return json({ error: 'Missing required fields' }, 400);
   if (!isEmail(email)) return json({ error: 'Invalid email' }, 400);
-  await send(env, 'Pedido de contacto — CV Interativo',
+  await send(env, 'Pedido de contacto — CV Interativo' + tag(req),
     `Nome: ${name}\nEmail: ${email}\nEmpresa: ${company}\nTelefone: ${phone || 'N/A'}\nMotivo: ${reason || 'N/A'}`,
     email);
   return json({ success: true });
@@ -81,7 +84,7 @@ async function handleFeedback(req, env) {
   if (!(await verifyTurnstile(d.token, req, env))) return json({ error: 'Verification failed' }, 403);
   const feedback = clean(d.feedback), email = clean(d.email, 200);
   if (!feedback) return json({ error: 'Feedback is required' }, 400);
-  await send(env, 'Feedback CV Interativo',
+  await send(env, 'Feedback CV Interativo' + tag(req),
     `Feedback:\n${feedback}\n\nEmail: ${email || 'Anónimo'}`,
     isEmail(email) ? email : undefined);
   return json({ success: true });
