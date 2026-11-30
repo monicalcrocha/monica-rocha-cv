@@ -284,13 +284,13 @@ export const toolsData = [
       'Slack (colaboração e comunicação interna)',
       'Excel (organização, análise funcional e reporting)',
       'PowerPoint / Google Slides / Canva (apresentações comerciais e estratégicas)',
-      'Trello / Asana / Jira (gestão de tarefas e projetos)'
+      'Trello / Asana / Jira / Confluence (gestão de tarefas, projetos e documentação)'
     ],
     itemsEN: [
       'Slack (collaboration and internal communication)',
       'Excel (organisation, functional analysis and reporting)',
       'PowerPoint / Google Slides / Canva (commercial and strategic presentations)',
-      'Trello / Asana / Jira (task and project management)'
+      'Trello / Asana / Jira / Confluence (task, project and documentation management)'
     ]
   }
 ];
