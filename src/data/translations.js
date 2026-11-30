@@ -627,7 +627,8 @@ export const translations = {
           title: "Atlassian",
           expandable: true,
           subItems: [
-            { title: "Get started quickly with Jira", certificateUrl: "/files/GetStartedQuicklyWithJira.pdf" }
+            { title: "Get started quickly with Jira", certificateUrl: "/files/GetStartedQuicklyWithJira.pdf" },
+            { title: "Manage your content in Confluence", certificateUrl: "/files/ManageYourContentInConfluence.pdf" }
           ]
         },
         {
@@ -1282,7 +1283,8 @@ export const translations = {
           title: "Atlassian",
           expandable: true,
           subItems: [
-            { title: "Get started quickly with Jira", certificateUrl: "/files/GetStartedQuicklyWithJira.pdf" }
+            { title: "Get started quickly with Jira", certificateUrl: "/files/GetStartedQuicklyWithJira.pdf" },
+            { title: "Manage your content in Confluence", certificateUrl: "/files/ManageYourContentInConfluence.pdf" }
           ]
         },
         {
