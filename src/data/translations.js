@@ -632,6 +632,13 @@ export const translations = {
           ]
         },
         {
+          title: "Scrum Inc. (Agile Education)",
+          expandable: true,
+          subItems: [
+            { title: "Registered Scrum Basics™", certificateUrl: "/files/RegisteredScrumBasics.pdf" }
+          ]
+        },
+        {
           title: "Santander Open Academy",
           expandable: true,
           subItems: [
@@ -1285,6 +1292,13 @@ export const translations = {
           subItems: [
             { title: "Get started quickly with Jira", certificateUrl: "/files/GetStartedQuicklyWithJira.pdf" },
             { title: "Manage your content in Confluence", certificateUrl: "/files/ManageYourContentInConfluence.pdf" }
+          ]
+        },
+        {
+          title: "Scrum Inc. (Agile Education)",
+          expandable: true,
+          subItems: [
+            { title: "Registered Scrum Basics™", certificateUrl: "/files/RegisteredScrumBasics.pdf" }
           ]
         },
         {
